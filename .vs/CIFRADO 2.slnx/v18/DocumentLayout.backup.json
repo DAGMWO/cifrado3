@@ -1,17 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\",
+  "WorkspaceRootPath": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\programacion orientada a eventos\\cifrado 2\\cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\eventos\\cifrado 2\\cifrado 2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\programacion orientada a eventos\\cifrado 2\\cifrado 2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\eventos\\cifrado 2\\cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\programacion orientada a eventos\\cifrado 2\\cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|c:\\users\\iedep\\documents\\mayo agosto 2026\\eventos\\cifrado 2\\cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D342A9B2-BB6A-A19B-12D0-7CECDFCF63CC}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BE5874AD-7739-418A-86F3-6EFB2288DA16}|CIFRADO 2\\CIFRADO 2.csproj|solutionrelative:cifrado 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -25,46 +29,53 @@
           "SelectedChildIndex": 2,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "CIFRADO 2\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.Designer.cs",
-              "RelativeToolTip": "CIFRADO 2\\Form1.Designer.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
+              "RelativeDocumentMoniker": "CIFRADO 2\\Form1.cs",
+              "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CIFRADO 2\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T23:01:32.019Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-05T01:06:58.589Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
               "RelativeDocumentMoniker": "CIFRADO 2\\Form1.cs",
-              "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
+              "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
               "RelativeToolTip": "CIFRADO 2\\Form1.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-27T22:35:38.737Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CIFRADO 2\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.Designer.cs",
+              "RelativeToolTip": "CIFRADO 2\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T23:01:32.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs",
               "RelativeDocumentMoniker": "CIFRADO 2\\Form1.cs",
               "ToolTip": "C:\\Users\\iedep\\Documents\\mayo agosto 2026\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs [Dise\u00F1o]",
-              "RelativeToolTip": "CIFRADO 2\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\programacion orientada a eventos\\CIFRADO 2\\CIFRADO 2\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-27T22:32:33.058Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-06-27T22:32:33.058Z"
             }
           ]
         }

@@ -14,7 +14,7 @@ namespace CIFRADO_2
             abecedario = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "Ñ", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "ñ", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z"];
 
 
-            caracteres = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "(", ")", "/", "&", "%", "$", "#", "!", "¡", "°", "*", "-", "+", ">", "<", ";", "A", "B", "C", "{", "]", "}", "[", "/", "*", ",", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "R", "S", "T"];
+            caracteres = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "(", ")", "/", "&", "%", "$", "#", "!", "¡", "°", "*", "-", "+", ">", "<", ";", "A", "B", "C", "{", "]", "}", "[", "|", "*", ",", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "R", "S", "T"];
 
         }
 
@@ -30,7 +30,7 @@ namespace CIFRADO_2
         private void btninicio_Click(object sender, EventArgs e)
         {
 
-            lblRegistro.Text = "";
+            txtCifrado1.Text = "";
             int encontre = -1;
             string resultado = "";
 
@@ -49,11 +49,32 @@ namespace CIFRADO_2
                 resultado += caracteres[encontre];
             }
 
-            lblRegistro.Text = resultado;
+            txtCifrado1.Text = resultado;
         }
 
+        private void btnDecifrado_Click(object sender, EventArgs e)
+        {
+            txtDecifrado2.Text = "";
+            int encontre1 = -1;
+            string resultado1 = "";
 
+            for (int c = 0; c < txtDecifrado.Text.Length; c++)
+            {
+                for (int i = 0; i < caracteres.Count; i++)
+                {
+                    string variable = "" + txtDecifrado.Text[c];
 
+                    if (variable == caracteres[i])
+                    {
+                        encontre1 = i;
+                    }
+
+                }
+                resultado1 += abecedario[encontre1];
+            }
+
+            txtDecifrado2.Text = resultado1;
+        }
     }
 }
        

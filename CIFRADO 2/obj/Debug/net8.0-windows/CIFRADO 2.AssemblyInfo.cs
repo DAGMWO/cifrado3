@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CIFRADO 2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94be3d23445d9e545014ebb5720044e34dd6bd43")]
 [assembly: System.Reflection.AssemblyProductAttribute("CIFRADO 2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CIFRADO 2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
